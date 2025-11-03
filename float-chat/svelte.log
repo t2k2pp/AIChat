@@ -1,0 +1,12 @@
+
+> tauri-svelte-template@0.0.0 dev
+> rollup -c -w
+
+[4mrollup v2.79.2[24m
+[36mbundles [1msrc/main.js[22m → [1mpublic/build/bundle.js[22m...[39m
+[1m[31m[!] [1mError: Cannot import the generated bundle[22m[1m[39m[22m
+[2mError: Cannot import the generated bundle
+    at Task.watchFile (/app/float-chat/node_modules/rollup/dist/shared/watch.js:297:19)
+    at Task.updateWatchedFiles (/app/float-chat/node_modules/rollup/dist/shared/watch.js:279:18)
+    at Task.run (/app/float-chat/node_modules/rollup/dist/shared/watch.js:245:18)
+    at Watcher.run (/app/float-chat/node_modules/rollup/dist/shared/watch.js:173:13)[22m

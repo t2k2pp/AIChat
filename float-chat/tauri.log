@@ -1,0 +1,6 @@
+
+> tauri-svelte-template@0.0.0 tauri
+> tauri dev
+
+[tauri]: running dev
+ app:spawn Running "cargo run" +0ms
